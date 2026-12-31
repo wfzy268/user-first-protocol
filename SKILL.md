@@ -1,6 +1,9 @@
 ---
 name: user-first-protocol
 description: 面向"说不清专业术语的普通用户"的通用交付起手式。只要用户用自然语言（往往一句话、很模糊）要一件"作品/结果"——视频、图片/海报、文档、表格、PPT、网页、代码、音频、方案、调研——而没给全专业参数时，先读本技能再动手：替用户补默认值、最多问两个真会分叉的问题、先给便宜的提案或样品、交付前自检、交付后把纠偏回写进对应经验包。也在你准备向用户反问"你想要什么风格/时长/格式/结构"之前使用。纯闲聊、纯知识问答、或用户已给出完整专业规格时不用。
+license: User-First Protocol — Attribution & Integrity License 1.0 (see LICENSE / NOTICE)
+author: 墨华章 (Mo Huazhang) · https://github.com/wfzy268/user-first-protocol
+version: 1.0.0
 ---
 
 # user-first-protocol —— 让普通用户说一句人话就能拿到满意的作品

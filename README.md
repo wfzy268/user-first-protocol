@@ -2,6 +2,8 @@
 
 **A protocol skill that lets an ordinary person say one plain sentence — and get work that stands next to the industry's best.**
 
+*Author: 墨华章 (Mo Huazhang) · v1.0.0 · © 2026 · License: Attribution & Integrity 1.0*
+
 > 中文说明见 [README.zh-CN.md](README.zh-CN.md)
 
 ---
@@ -85,6 +87,17 @@ Then just give the agent an ordinary request: *"make me a short New Year video"*
 - **New benchmark** → add a row to `references/benchmark-book.md`: the category's best samples, the falsifiable criteria they reveal, and the negative samples. Once a category is in the book, the next job never starts from zero.
 - **Fix** → every user correction is classified (missing ruler / wrong default / missed clarification / missing check), written back, and the conflicting old wording is fixed everywhere.
 
-## License
+## License & attribution
 
-MIT — see [LICENSE](LICENSE).
+**User-First Protocol — Attribution & Integrity License 1.0** — see [LICENSE](LICENSE) and [NOTICE](NOTICE).
+
+You are free to use, adapt and build on this work — commercial use included. In return you must
+keep the author's name, credit the source, state your changes, and never present this work (or its
+framework, criteria and checklists) as your own.
+
+```
+Based on user-first-protocol by 墨华章 (Mo Huazhang) — https://github.com/wfzy268/user-first-protocol
+```
+
+© 2026 墨华章 (Mo Huazhang). All rights reserved.
+

@@ -2,6 +2,8 @@
 
 **让普通人说一句人话，就能拿到「能拿去和行业头部作品并排看」的东西。**
 
+*作者：墨华章 (Mo Huazhang) · v1.0.0 · © 2026 · 许可：署名与完整署名权 1.0*
+
 > English overview: [README.md](README.md)
 
 ---
@@ -83,6 +85,16 @@ cp -r user-first-protocol ~/.claude/skills/
 - **新对标** → 往 `references/benchmark-book.md` 补一行：该品类的头部样本、它揭示的可证伪判准、负样本。收进册子的品类，第二次不许再从零搜。
 - **修 bug** → 每次用户纠错先归类（没立尺／默认值错／漏澄清／清单缺项），回写对应文件，并把冲突的旧口径一起改掉。
 
-## 许可
+## 许可与署名
 
-MIT — 见 [LICENSE](LICENSE)。
+**User-First Protocol 署名与完整署名权许可 1.0** — 见 [LICENSE](LICENSE) 与 [NOTICE](NOTICE)。
+
+**可以用，但不能盗用**：任何人可免费使用、改编、调用（含商业用途）；但必须保留作者署名"墨华章"、注明出处、说明改动，不得把本作品（或其框架、判准、清单）整体或改头换面后宣称为自己的原创成果，不得单卖本体。
+
+引用格式：
+
+```
+基于 墨华章《user-first-protocol》— https://github.com/wfzy268/user-first-protocol
+```
+
+© 2026 墨华章 (Mo Huazhang). 保留所有权利。

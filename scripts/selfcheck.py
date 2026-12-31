@@ -1,4 +1,7 @@
 # -*- coding: utf-8 -*-
+# © 2026 墨华章 (Mo Huazhang). All rights reserved.
+# user-first-protocol v1.0.0 — User-First Protocol Attribution & Integrity License 1.0
+# Keep this notice in any copy or derivative. https://github.com/wfzy268/user-first-protocol
 """selfcheck.py —— user-first-protocol 的机器自检器（G1 硬指标 + G2 自动项）
 
 用法:

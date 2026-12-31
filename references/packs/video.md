@@ -133,3 +133,7 @@ z - lp(nz,8)` 纯高通噪声 | 限定 300–5k 带通：`mid = lp(nz,5)-lp(nz,7
 - [ ] 交付说明含「审美坐标」与"补齐动作"
 - [ ] 对外/年度/品牌片：中英双语；时长撑得起叙事（≥60 秒）；年度事件逐条有查证来源
 - [ ] 若是"电影级"命题：光源方向/色温统一、材质有细节、有镜头语言（景别/运动/景深）、声音有空间——四项逐条自证
+
+---
+
+<small>© 2026 墨华章 (Mo Huazhang) · user-first-protocol v1.0.0 · 许可：User-First Protocol 署名与完整署名权许可 1.0（见仓库 LICENSE / NOTICE）· https://github.com/wfzy268/user-first-protocol</small>

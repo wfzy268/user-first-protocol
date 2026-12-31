@@ -43,3 +43,8 @@
 ```
 
 写包的要领：默认值给**具体值**（"竖屏 9:16、15–30 秒"），不要写"视情况而定"；验收清单必须**可检查**（"ffprobe 时长=15.000s" 而不是"时长合适"）；坑记录每次真实任务后追加，不删旧行。
+
+
+---
+
+<small>© 2026 墨华章 (Mo Huazhang) · user-first-protocol v1.0.0 · 许可：User-First Protocol 署名与完整署名权许可 1.0（见仓库 LICENSE / NOTICE）· https://github.com/wfzy268/user-first-protocol</small>

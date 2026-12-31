@@ -50,3 +50,8 @@
 | PPT/汇报 | 会后还记得哪一页 | —— | 待补 |
 | 报告/调研 | 老板只读第一段会怎么下判断 | —— | 待补 |
 | 表格/数据 | 打开 3 秒能不能自己看懂 | —— | 待补 |
+
+
+---
+
+<small>© 2026 墨华章 (Mo Huazhang) · user-first-protocol v1.0.0 · 许可：User-First Protocol 署名与完整署名权许可 1.0（见仓库 LICENSE / NOTICE）· https://github.com/wfzy268/user-first-protocol</small>

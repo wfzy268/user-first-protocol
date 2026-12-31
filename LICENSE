@@ -1,21 +1,78 @@
-MIT License
+USER-FIRST PROTOCOL — ATTRIBUTION & INTEGRITY LICENSE 1.0
+user-first-protocol · 署名与完整署名权许可 1.0
 
-Copyright (c) 2026 wfzy268
+Copyright (c) 2026 墨华章 (Mo Huazhang). All rights reserved.
+Author / 作者：墨华章 (Mo Huazhang) · https://github.com/wfzy268
+Repository：https://github.com/wfzy268/user-first-protocol
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+本许可适用于本仓库的全部内容——协议、文档、判准、清单、模板、提示词与脚本（以下统称"本作品"）。
+This license covers all content of this repository — protocol, documents, criteria,
+checklists, templates, prompts and scripts (together, "the Work").
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+────────────────────────────────────────────────────────────────────────
+1. 允许 / Permissions
+────────────────────────────────────────────────────────────────────────
+You may use, study, copy, redistribute, modify and adapt the Work — for personal,
+internal, educational or commercial purposes — and you may call it from your own
+agents and products, free of charge and without asking permission.
+任何人可以免费使用、学习、复制、分发、修改、改编本作品（含个人、内部、教学与商业用途），
+也可以在自己的智能体与产品中调用，无需另行申请许可。
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+────────────────────────────────────────────────────────────────────────
+2. 必须 / Conditions — use it, but do not steal it（可以用，但不能盗用）
+────────────────────────────────────────────────────────────────────────
+2.1 署名须保留 / Keep the attribution.
+    Every copy, fork, redistribution, modification or derivative must keep the
+    author's name "墨华章 (Mo Huazhang)", the original repository link, and this
+    license text. You may not delete, hide, alter or replace the author's signature
+    — including the author line in SKILL.md / README / NOTICE.
+    任何复制、分发、修改或衍生版本都必须保留"墨华章 (Mo Huazhang)"署名、原仓库链接与本许可文本；
+    不得删除、隐藏、改写或替换作者署名（包括 SKILL.md、README、NOTICE 中的作者行）。
+
+2.2 注明出处 / Credit the source.
+    Wherever the Work is used or described (README, product page, slide, article,
+    video, course material), visibly credit: "Based on user-first-protocol by 墨华章
+    (Mo Huazhang) — https://github.com/wfzy268/user-first-protocol".
+    在任一使用或介绍本作品的场合，须以显著方式注明「基于 墨华章《user-first-protocol》」
+    并附原仓库链接。
+
+2.3 改动须声明 / State your changes.
+    If you modify the Work, say what you changed, and never imply that the original
+    author endorses you or your version.
+    修改后须说明改了什么，不得暗示原作者为你或你的版本背书。
+
+2.4 不得冒名 / No misappropriation.
+    You may not present the Work — or the substance of its framework, criteria,
+    checklists or prompts, wholly or repackaged — as your own original work,
+    methodology, proprietary asset or invention; and you may not take exclusive
+    rights over it (patent, copyright registration, exclusive licence).
+    不得把本作品（或其框架、判准、清单、提示词的实质内容）整体或改头换面后宣称为本人或本团队的
+    原创成果、方法论或专有资产；不得就其实质内容申请独占权利。
+
+2.5 同等许可 / Same license.
+    Derivative works must be distributed under this license (or a stricter one that
+    preserves the attribution).
+    衍生作品须以本许可（或更严格且保留署名的许可）发布。
+
+2.6 不得单卖本体 / Don't resell the Work itself.
+    You may not sell the Work itself, an unmodified or lightly modified copy, or its
+    substantial content as a standalone paid product, paid course or paid skill pack.
+    (Using it inside a larger product or service that credits the author is fine.)
+    不得把本作品本身、未修改或仅微改的副本、或其实质内容作为独立付费产品、付费课程、付费技能包发售；
+    作为更大产品或服务的一部分并署名使用，是允许的。
+
+────────────────────────────────────────────────────────────────────────
+3. 免责 / No warranty
+────────────────────────────────────────────────────────────────────────
+THE WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED,
+INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
+PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR
+ANY CLAIM, DAMAGES OR OTHER LIABILITY ARISING FROM, OUT OF OR IN CONNECTION WITH THE
+WORK OR ITS USE. 本作品按"现状"提供，不附带任何明示或暗示担保。
+
+────────────────────────────────────────────────────────────────────────
+4. 违反的后果 / Termination
+────────────────────────────────────────────────────────────────────────
+Violate any condition above and your permission to use the Work ends immediately.
+The author reserves all rights not expressly granted here.
+违反上述任一条件，许可自动终止；未明示授予的权利由作者保留。

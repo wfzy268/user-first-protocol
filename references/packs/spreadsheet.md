@@ -70,3 +70,7 @@
 - **打印/投屏友好**：页面设置到位（横向/缩放到一页宽/重复表头），配色克制（≤2 强调色）。
 - **盲测**：与同类行业优秀台账/仪表盘并排，看不出"AI 生成的表"。
 - 交付说明附「审美坐标」+ 十维评分（references/self-check.md §2）。
+
+---
+
+<small>© 2026 墨华章 (Mo Huazhang) · user-first-protocol v1.0.0 · 许可：User-First Protocol 署名与完整署名权许可 1.0（见仓库 LICENSE / NOTICE）· https://github.com/wfzy268/user-first-protocol</small>

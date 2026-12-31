@@ -72,3 +72,7 @@
 - **版式像正式文件**：封面或页眉含标题与日期；页脚页码；表格/图示对齐统一；无半页空。
 - **盲测**：与同类行业优秀文档并排阅读，普通读者分不出哪份是"模板"。
 - 交付说明附「审美坐标」（1–3 条：结构手法、对标文体、比常见做法好在哪）+ 十维评分（references/self-check.md §2）。
+
+---
+
+<small>© 2026 墨华章 (Mo Huazhang) · user-first-protocol v1.0.0 · 许可：User-First Protocol 署名与完整署名权许可 1.0（见仓库 LICENSE / NOTICE）· https://github.com/wfzy268/user-first-protocol</small>

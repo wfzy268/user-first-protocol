@@ -93,3 +93,8 @@
 - **零通稿腔、零散文腔**：删除任何一个形容词/比喻都不掉信息；不用感叹号与"震撼/史诗/泪目"。
 - **盲测**：与同题材优秀解说词/品牌片文案并排，读者更愿意转发。
 - 交付附「审美坐标」（母题、手法、对标与对照）+ 十维评分中第 5 维打 2 分的证据。
+
+
+---
+
+<small>© 2026 墨华章 (Mo Huazhang) · user-first-protocol v1.0.0 · 许可：User-First Protocol 署名与完整署名权许可 1.0（见仓库 LICENSE / NOTICE）· https://github.com/wfzy268/user-first-protocol</small>
